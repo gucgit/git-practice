@@ -1,1 +1,2 @@
 DevOps is awesome
+DevOps is bridge between operations and devlopment 
